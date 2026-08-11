@@ -50,12 +50,9 @@ function HomePage() {
           <Header className = "head"/>  {/* Needs to be changed to only My Logo */}
       </section>
 
-      <section id="left-pic">
-        <div className="hero">
-          <img src={grad_pic} className="grad" alt="" />
-        </div>
-        <div className="hero">
-          {/* Second hero div content */}
+      <section id="main-section">
+        <div className="grad">
+          <img src={grad_pic} alt="" />
         </div>
         <div>
           <h1>Hello, I'm John Hope</h1>
