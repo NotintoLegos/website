@@ -12,41 +12,37 @@ html, body, #root {
   min-height: 100vh;
 }
 
-.counter {
-  font-size: 16px;
-  padding: 5px 10px;
-  border-radius: 5px;
-  color: var(--accent);
-  background: var(--accent-bg);
-  border: 2px solid transparent;
-  transition: border-color 0.3s;
-  margin-bottom: 24px;
 
-  &:hover {
-    border-color: var(--accent-border);
-  }
-  &:focus-visible {
-    outline: 2px solid var(--accent);
-    outline-offset: 2px;
-  }
-}
 
 
 #main-section {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: flex-start;
   gap: 2rem;
   padding: 2rem 1.5rem;
   text-align: left;
 }
 
+.content-column {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  flex: 1 1 0;
+  min-width: 280px;
+}
+
+.hero-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
 .grad {
   display: flex;
   justify-content: flex-start;
-  align-items: center;
+  align-items: flex-start;
   width: fit-content;
-  margin-right: 1rem;
 }
 
 .grad img {
@@ -55,6 +51,41 @@ html, body, #root {
   max-width: 280px;
   height: auto;
   border-radius: 12px;
+}
+
+#hidden-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+  max-width: 100%;
+}
+
+#hidden-info > div {
+  width: 100%;
+  max-width: 100%;
+}
+
+#hidden-info button {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+#hidden-info .contact-content {
+  width: 100%;
+  max-width: 100%;
+}
+
+@media (max-width: 768px) {
+  #main-section {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .content-column {
+    width: 100%;
+  }
 }
 
 #center {

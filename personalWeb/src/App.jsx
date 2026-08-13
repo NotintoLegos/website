@@ -54,29 +54,32 @@ function HomePage() {
         <div className="grad">
           <img src={grad_pic} alt="" />
         </div>
-        <div>
-          <h1>Hello, I'm John Hope</h1>
-          <p>Welcome to my portfolio page</p>
-        </div>
+        <div className="content-column">
+          <div className="hero-text">
+            <h1>Hello, I'm John Hope</h1>
+            <p>Welcome to my portfolio page</p>
+          </div>
 
+          <section id="hidden-info">
+            <DropDown name='about' label="About Me">
+              <About />
+            </DropDown>
+
+            <DropDown name='projects' label="Projects">
+              <Projects />
+            </DropDown>
+
+            <DropDown name='contact' label="Contact">
+              <div className='contact-content'>
+                <p>Email: exampleTest</p>
+              </div>
+            </DropDown>
+          </section>
+        </div>
       </section>
       
 
-      <section id= "hidden-info">
-        <DropDown name='about' label="About Me">
-          <About />
-        </DropDown>
-
-        <DropDown name='projects' label="Projects">
-          <Projects />
-        </DropDown>
-
-        <DropDown name= 'contact' label="Contact">
-          <div className='contact-content'>
-            <p>Email: exampleTest</p>
-          </div>
-        </DropDown>
-      </section>
+      
 
       <section id="next-steps">
         <div id="social">
