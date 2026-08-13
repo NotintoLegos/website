@@ -1,21 +1,23 @@
 :root {
-  --text: #6b6375;
-  --text-h: #08060d;
-  --bg: #cef3d2;
-  --border: #7c58c5;
-  --code-bg: #f4f3ec;
-  --accent: #aa3bff;
-  --accent-bg: rgba(170, 59, 255, 0.1);
-  --accent-border: rgba(170, 59, 255, 0.5);
-  --social-bg: rgba(244, 243, 236, 0.5);
-  --shadow:
-    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+  --text: #2d3748;
+  --text-h: #1a202c;
+  --bg: #edf7ef;
+  --panel: rgba(255, 255, 255, 0.72);
+  --panel-strong: #ffffff;
+  --border: rgba(55, 92, 66, 0.12);
+  --code-bg: #f5f7f3;
+  --accent: #2f7f5b;
+  --accent-strong: #1f5f43;
+  --accent-bg: rgba(47, 127, 91, 0.12);
+  --accent-border: rgba(47, 127, 91, 0.3);
+  --social-bg: rgba(255, 255, 255, 0.7);
+  --shadow: rgba(23, 35, 26, 0.12) 0 16px 32px -18px;
 
   --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
   --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
   --mono: ui-monospace, Consolas, monospace;
 
-  color-scheme: light dark;
+  color-scheme: light;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -26,7 +28,7 @@ html {
   font: 18px/145% var(--sans);
   letter-spacing: 0.18px;
   color: var(--text);
-  background: var(--bg);
+  background: linear-gradient(180deg, #effaf0 0%, #edf3f0 100%);
 }
 
 @media (max-width: 1024px) {
@@ -37,21 +39,19 @@ html {
 
 body {
   margin: 0;
-  /* Explicitly inherit so Vite's default #242424 doesn't override */
   color: var(--text);
-  background: var(--bg);
+  background: radial-gradient(circle at top left, rgba(118, 177, 126, 0.18), transparent 26%),
+    linear-gradient(180deg, #effaf0 0%, #edf3f0 100%);
 }
 
 #root {
-  width: 1126px;
+  width: 100%;
   max-width: 100%;
   margin: 0 auto;
-  text-align: center;
-  border-inline: 1px solid var(--border);
+  text-align: left;
   min-height: 100svh;
   display: flex;
   flex-direction: column;
   box-sizing: border-box;
-  /* Ensure the root div doesn't stay transparent */
-  background: var(--bg);
+  background: transparent;
 }

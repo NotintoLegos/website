@@ -17,10 +17,17 @@ html, body, #root {
 
 #main-section {
   display: flex;
-  align-items: flex-start;
-  justify-content: flex-start;
-  gap: 2rem;
-  padding: 2rem 1.5rem;
+  align-items: center;
+  justify-content: center;
+  gap: 2.5rem;
+  width: min(1100px, calc(100vw - 2rem));
+  margin: 2rem auto 1rem;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid var(--border);
+  border-radius: 28px;
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(10px);
   text-align: left;
 }
 
@@ -38,19 +45,36 @@ html, body, #root {
   gap: 0.75rem;
 }
 
+.hero-text h1 {
+  margin: 0;
+  font-size: clamp(2.1rem, 3vw, 3.6rem);
+  line-height: 1.05;
+  letter-spacing: -0.06em;
+  color: var(--text-h);
+}
+
+.hero-text p {
+  margin: 0;
+  font-size: 1.1rem;
+  color: rgba(45, 55, 72, 0.8);
+}
+
 .grad {
   display: flex;
   justify-content: flex-start;
-  align-items: flex-start;
-  width: fit-content;
+  align-items: center;
+  flex: 0 0 min(320px, 36vw);
+  max-width: min(320px, 36vw);
 }
 
 .grad img {
   display: block;
   margin: 0;
-  max-width: 280px;
+  width: 100%;
   height: auto;
-  border-radius: 12px;
+  border-radius: 22px;
+  object-fit: cover;
+  box-shadow: 0 18px 40px rgba(24, 38, 32, 0.14);
 }
 
 #hidden-info {
@@ -64,27 +88,55 @@ html, body, #root {
 #hidden-info > div {
   width: 100%;
   max-width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.64);
 }
 
 #hidden-info button {
   width: 100%;
   max-width: 100%;
   box-sizing: border-box;
+  background: transparent;
+  color: var(--text-h);
+  border: none;
+  text-align: left;
+  padding: 1rem 1.1rem;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
 }
 
-#hidden-info .contact-content {
+#hidden-info button:hover,
+#hidden-info button.active {
+  background: var(--accent-bg);
+  color: var(--accent-strong);
+}
+
+#hidden-info .contact-content,
+#hidden-info > div > div {
   width: 100%;
   max-width: 100%;
+  padding: 0 1.1rem 1rem;
+  box-sizing: border-box;
 }
 
 @media (max-width: 768px) {
   #main-section {
     flex-direction: column;
     align-items: center;
+    padding: 1.25rem;
   }
 
   .content-column {
     width: 100%;
+  }
+
+  .grad {
+    max-width: 100%;
+    flex-basis: 100%;
   }
 }
 
